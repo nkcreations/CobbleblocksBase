@@ -1,0 +1,13 @@
+{
+  "species": "samuel",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:samuel",
+      "model": "cobblemon:samuel.geo",
+      "texture": "cobblemon:samuel",
+      "layers": []
+    }
+  ]
+}

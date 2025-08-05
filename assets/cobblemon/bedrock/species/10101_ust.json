@@ -1,0 +1,13 @@
+{
+  "species": "ust",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:ust",
+      "model": "cobblemon:ust.geo",
+      "texture": "cobblemon:ust",
+      "layers": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "willy-1",
+      "pokemon": "willy",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "common",
+      "level": "5-15",
+      "weight": 9.0,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:plains",
+          "#minecraft:is_forest"
+        ]
+      }
+    }
+  ]
+}

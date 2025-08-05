@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "rocio-1",
+      "pokemon": "rocio",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "common",
+      "level": "5-17",
+      "weight": 9.0,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "minecraft:flower_forest",
+          "minecraft:meadow"
+        ]
+      }
+    }
+  ]
+}

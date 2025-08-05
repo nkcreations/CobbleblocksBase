@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "lolo-1",
+      "pokemon": "lolo",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "uncommon",
+      "level": "12-28",
+      "weight": 8.0,
+      "condition": {
+        "canSeeSky": true,
+        "timeRange": "night",
+        "biomes": [
+          "#minecraft:is_desert",
+          "#minecraft:is_badlands"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "implemented": true,
+  "name": "Vegetta777",
+  "nationalPokedexNumber": 10105,
+  "primaryType": "steel",
+  "secondaryType": "fairy",
+  "abilities": [
+    "sturdy",
+    "h:justified"
+  ],
+  "baseStats": {
+    "hp": 70,
+    "attack": 85,
+    "defence": 120,
+    "special_attack": 50,
+    "special_defence": 70,
+    "speed": 35
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 90,
+  "maleRatio": 1.0,
+  "shoulderMountable": false,
+  "baseExperienceYield": 155,
+  "experienceGroup": "slow",
+  "eggCycles": 25,
+  "eggGroups": [
+    "mineral",
+    "fairy"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:harden",
+    "1:metalclaw",
+    "1:fairywind",
+    "18:sacredsword",
+    "22:charm",
+    "26:irondefense",
+    "30:calmmind",
+    "34:powergem",
+    "40:kingsshield"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.vegetta777.desc"
+  ],
+  "preEvolution": "samuel",
+  "evolutions": [
+    {
+      "id": "vegetta777_supervegetta",
+      "variant": "level_up",
+      "result": "supervegetta",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 38
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.7,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "defence": 2
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "richling-1",
+      "pokemon": "richling",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "rare",
+      "level": "25-40",
+      "weight": 3.0,
+      "condition": {
+        "maxY": 32,
+        "biomes": [
+          "#minecraft:is_overworld_caves",
+          "minecraft:dripstone_caves"
+        ]
+      }
+    }
+  ]
+}

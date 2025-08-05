@@ -1,0 +1,79 @@
+{
+  "implemented": true,
+  "name": "Grefg",
+  "nationalPokedexNumber": 10110,
+  "primaryType": "electric",
+  "secondaryType": "fighting",
+  "abilities": [
+    "guts"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 60,
+    "defence": 30,
+    "special_attack": 50,
+    "special_defence": 30,
+    "speed": 70
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 180,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 58,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 15,
+  "eggGroups": [
+    "human_like"
+  ],
+  "moves": [
+    "1:machpunch",
+    "1:thundershock",
+    "5:taunt",
+    "10:karatechop"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.grefg.desc"
+  ],
+  "evolutions": [
+    {
+      "id": "grefg_thegrefg",
+      "variant": "level_up",
+      "result": "thegrefg",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 22
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.5,
+  "hitbox": {
+    "width": 0.6,
+    "height": 1.2,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "speed": 1
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "implemented": true,
+  "name": "Mikecrack",
+  "nationalPokedexNumber": 10125,
+  "primaryType": "fairy",
+  "secondaryType": "fire",
+  "abilities": [
+    "friendguard",
+    "h:flashfire"
+  ],
+  "baseStats": {
+    "hp": 70,
+    "attack": 80,
+    "defence": 65,
+    "special_attack": 110,
+    "special_defence": 70,
+    "speed": 125
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 265,
+  "experienceGroup": "fast",
+  "eggCycles": 15,
+  "eggGroups": [
+    "fairy",
+    "field"
+  ],
+  "moves": [
+    "1:ember",
+    "1:tailwhip",
+    "1:charm",
+    "25:doubleteam",
+    "30:mysticalfire",
+    "35:flamecharge",
+    "40:sparklingaria",
+    "45:helpinghand",
+    "50:mistyexplosion",
+    "55:overheat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.mikecrack.desc"
+  ],
+  "preEvolution": "mikepuppy",
+  "evolutions": [],
+  "baseScale": 0.6,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.4,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "speed": 3
+  }
+}

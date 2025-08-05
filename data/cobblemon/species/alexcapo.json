@@ -1,0 +1,74 @@
+{
+  "implemented": true,
+  "name": "Alexcapo",
+  "nationalPokedexNumber": 10123,
+  "primaryType": "ghost",
+  "secondaryType": "ice",
+  "abilities": [
+    "snowwarning",
+    "h:illuminate"
+  ],
+  "baseStats": {
+    "hp": 75,
+    "attack": 95,
+    "defence": 70,
+    "special_attack": 95,
+    "special_defence": 70,
+    "speed": 115
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 270,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": [
+    "ghost",
+    "amorphous"
+  ],
+  "moves": [
+    "1:astonish",
+    "1:iceshard",
+    "1:leer",
+    "1:shadowsneak",
+    "34:shadowclaw",
+    "40:frostbreath",
+    "46:phantomforce",
+    "52:freezedry",
+    "58:moonlight",
+    "64:haze"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.alexcapo.desc"
+  ],
+  "preEvolution": "alexnino",
+  "evolutions": [],
+  "baseScale": 0.8,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.8,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "speed": 3
+  }
+}

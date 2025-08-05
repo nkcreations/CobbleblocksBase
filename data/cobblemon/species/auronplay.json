@@ -1,0 +1,86 @@
+{
+  "implemented": true,
+  "name": "AuronPlay",
+  "nationalPokedexNumber": 10114,
+  "primaryType": "dark",
+  "secondaryType": "fire",
+  "abilities": [
+    "intimidate",
+    "h:unnerve"
+  ],
+  "baseStats": {
+    "hp": 80,
+    "attack": 60,
+    "defence": 65,
+    "special_attack": 90,
+    "special_defence": 70,
+    "speed": 60
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 90,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 162,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 20,
+  "eggGroups": [
+    "human_like",
+    "monster"
+  ],
+  "moves": [
+    "1:ember",
+    "1:leer",
+    "1:faketears",
+    "19:incinerate",
+    "24:beatup",
+    "29:smokescreen",
+    "34:sludgebomb",
+    "39:banefulbunker"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.auronplay.desc"
+  ],
+  "preEvolution": "raul",
+  "evolutions": [
+    {
+      "id": "auronplay_auron",
+      "variant": "level_up",
+      "result": "auron",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 37
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.6,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "special_attack": 2
+  }
+}

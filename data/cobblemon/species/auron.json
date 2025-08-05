@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Auron",
+  "nationalPokedexNumber": 10115,
+  "primaryType": "dark",
+  "secondaryType": "fire",
+  "abilities": [
+    "intimidate",
+    "h:unnerve"
+  ],
+  "baseStats": {
+    "hp": 100,
+    "attack": 70,
+    "defence": 80,
+    "special_attack": 120,
+    "special_defence": 90,
+    "speed": 65
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 262,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 20,
+  "eggGroups": [
+    "human_like",
+    "monster"
+  ],
+  "moves": [
+    "1:ember",
+    "1:leer",
+    "1:faketears",
+    "19:incinerate",
+    "24:beatup",
+    "29:smokescreen",
+    "34:sludgebomb",
+    "37:nastyplot",
+    "42:banefulbunker",
+    "48:overheat",
+    "54:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.auron.desc"
+  ],
+  "preEvolution": "auronplay",
+  "evolutions": [],
+  "baseScale": 0.8,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.8,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "special_attack": 3
+  }
+}

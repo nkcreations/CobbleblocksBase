@@ -1,0 +1,73 @@
+{
+  "implemented": true,
+  "name": "ElRichMC",
+  "nationalPokedexNumber": 10129,
+  "primaryType": "steel",
+  "secondaryType": "dragon",
+  "abilities": [
+    "megalauncher",
+    "h:pressure"
+  ],
+  "baseStats": {
+    "hp": 90,
+    "attack": 125,
+    "defence": 110,
+    "special_attack": 95,
+    "special_defence": 80,
+    "speed": 90
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 25,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 280,
+  "experienceGroup": "slow",
+  "eggCycles": 30,
+  "eggGroups": [
+    "dragon",
+    "mineral"
+  ],
+  "moves": [
+    "1:metalclaw",
+    "1:twister",
+    "1:irondefense",
+    "40:shiftgear",
+    "45:geargrind",
+    "50:dragonbreath",
+    "55:heavyslam",
+    "60:flashcannon",
+    "65:technoblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.elrichmc.desc"
+  ],
+  "preEvolution": "richling",
+  "evolutions": [],
+  "baseScale": 0.9,
+  "hitbox": {
+    "width": 1.0,
+    "height": 2.0,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "attack": 3
+  }
+}

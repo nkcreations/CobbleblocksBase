@@ -1,0 +1,26 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "grefg-1",
+      "pokemon": "grefg",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "uncommon",
+      "level": "10-22",
+      "weight": 7.0,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": [
+          "#minecraft:is_badlands",
+          "#minecraft:is_savanna"
+        ]
+      }
+    }
+  ]
+}

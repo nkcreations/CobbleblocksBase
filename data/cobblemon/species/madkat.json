@@ -1,0 +1,79 @@
+{
+  "implemented": true,
+  "name": "MadKat",
+  "nationalPokedexNumber": 10103,
+  "primaryType": "electric",
+  "secondaryType": "flying",
+  "abilities": [
+    "motordrive",
+    "h:tangledfeet"
+  ],
+  "baseStats": {
+    "hp": 75,
+    "attack": 80,
+    "defence": 70,
+    "special_attack": 115,
+    "special_defence": 75,
+    "speed": 110
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "0-4"
+    },
+    "moving": {
+      "fly": {
+        "canFly": true
+      },
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 241,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": [
+    "flying"
+  ],
+  "moves": [
+    "1:peck",
+    "1:thundershock",
+    "1:quickattack",
+    "1:doubleteam",
+    "16:swift",
+    "20:nastyplot",
+    "24:acidspray",
+    "28:uproar",
+    "32:thunderbolt",
+    "36:focusblast",
+    "42:hurricane",
+    "48:payday"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.madkat.desc"
+  ],
+  "preEvolution": "rubius",
+  "evolutions": [],
+  "baseScale": 0.8,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.8,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "special_attack": 2,
+    "speed": 1
+  }
+}

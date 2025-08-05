@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "samuel-1",
+      "pokemon": "samuel",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "uncommon",
+      "level": "8-18",
+      "weight": 6.0,
+      "condition": {
+        "biomes": [
+          "#minecraft:is_mountain",
+          "#minecraft:is_overworld_caves"
+        ]
+      }
+    }
+  ]
+}

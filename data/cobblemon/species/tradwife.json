@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Tradwife",
+  "nationalPokedexNumber": 10134,
+  "primaryType": "fairy",
+  "secondaryType": "normal",
+  "abilities": [
+    "queenlymajesty",
+    "h:healer"
+  ],
+  "baseStats": {
+    "hp": 95,
+    "attack": 65,
+    "defence": 85,
+    "special_attack": 105,
+    "special_defence": 115,
+    "speed": 70
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.0,
+  "shoulderMountable": false,
+  "baseExperienceYield": 260,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": [
+    "fairy",
+    "human_like"
+  ],
+  "moves": [
+    "1:charm",
+    "1:disarmingvoice",
+    "1:tackle",
+    "1:attract",
+    "18:sweetkiss",
+    "24:flatter",
+    "30:seedbomb",
+    "36:mistyexplosion",
+    "42:decorate",
+    "48:dazzlinggleam",
+    "54:moonblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.tradwife.desc"
+  ],
+  "preEvolution": "roro",
+  "evolutions": [],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.7,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "special_defence": 3
+  }
+}

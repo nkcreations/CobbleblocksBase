@@ -1,0 +1,13 @@
+{
+  "species": "madkat",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:madkat",
+      "model": "cobblemon:madkat.geo",
+      "texture": "cobblemon:madkat",
+      "layers": []
+    }
+  ]
+}

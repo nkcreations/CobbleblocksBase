@@ -1,0 +1,13 @@
+{
+  "species": "rubius",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:rubius",
+      "model": "cobblemon:rubius.geo",
+      "texture": "cobblemon:rubius",
+      "layers": []
+    }
+  ]
+}

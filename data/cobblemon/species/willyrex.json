@@ -1,0 +1,87 @@
+{
+  "implemented": true,
+  "name": "Willyrex",
+  "nationalPokedexNumber": 10108,
+  "primaryType": "normal",
+  "secondaryType": "dragon",
+  "abilities": [
+    "sniper",
+    "h:pickup"
+  ],
+  "baseStats": {
+    "hp": 65,
+    "attack": 85,
+    "defence": 60,
+    "special_attack": 70,
+    "special_defence": 60,
+    "speed": 95
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 90,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 160,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 20,
+  "eggGroups": [
+    "dragon",
+    "human_like"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:leer",
+    "1:twister",
+    "1:covet",
+    "20:dualchop",
+    "25:focusenergy",
+    "30:dragonrush",
+    "35:heavyslam",
+    "42:substitute"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.willyrex.desc"
+  ],
+  "preEvolution": "willy",
+  "evolutions": [
+    {
+      "id": "willyrex_willynft",
+      "variant": "level_up",
+      "result": "willynft",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 40
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.8,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "speed": 2
+  }
+}

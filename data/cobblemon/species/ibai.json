@@ -1,0 +1,74 @@
+{
+  "implemented": true,
+  "name": "Ibai",
+  "nationalPokedexNumber": 10117,
+  "primaryType": "water",
+  "secondaryType": "steel",
+  "abilities": [
+    "drizzle",
+    "h:thickfat"
+  ],
+  "baseStats": {
+    "hp": 150,
+    "attack": 70,
+    "defence": 80,
+    "special_attack": 100,
+    "special_defence": 90,
+    "speed": 30
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 270,
+  "experienceGroup": "slow",
+  "eggCycles": 25,
+  "eggGroups": [
+    "water_1",
+    "field"
+  ],
+  "moves": [
+    "1:watergun",
+    "1:tackle",
+    "1:defensecurl",
+    "30:surf",
+    "35:hypervoice",
+    "40:scald",
+    "45:entrainment",
+    "50:steelroller",
+    "55:hydropump",
+    "60:waterspout"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.ibai.desc"
+  ],
+  "preEvolution": "ibito",
+  "evolutions": [],
+  "baseScale": 1.2,
+  "hitbox": {
+    "width": 1.5,
+    "height": 2.2,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "hp": 3
+  }
+}

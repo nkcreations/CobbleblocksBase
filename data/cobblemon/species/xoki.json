@@ -1,0 +1,79 @@
+{
+  "implemented": true,
+  "name": "Xoki",
+  "nationalPokedexNumber": 10118,
+  "primaryType": "fighting",
+  "secondaryType": "dark",
+  "abilities": [
+    "angerpoint"
+  ],
+  "baseStats": {
+    "hp": 40,
+    "attack": 70,
+    "defence": 40,
+    "special_attack": 30,
+    "special_defence": 40,
+    "speed": 60
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 180,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 62,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 15,
+  "eggGroups": [
+    "human_like"
+  ],
+  "moves": [
+    "1:karatechop",
+    "1:focusenergy",
+    "6:taunt",
+    "12:furyswipes"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.xoki.desc"
+  ],
+  "evolutions": [
+    {
+      "id": "xoki_xokas",
+      "variant": "level_up",
+      "result": "xokas",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 32
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.5,
+  "hitbox": {
+    "width": 0.6,
+    "height": 1.3,
+    "fixed": false
+  },
+  "baseFriendship": 50,
+  "evYield": {
+    "attack": 1
+  }
+}

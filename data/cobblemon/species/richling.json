@@ -1,0 +1,80 @@
+{
+  "implemented": true,
+  "name": "Richling",
+  "nationalPokedexNumber": 10128,
+  "primaryType": "steel",
+  "secondaryType": "dragon",
+  "abilities": [
+    "pressure"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 70,
+    "defence": 80,
+    "special_attack": 50,
+    "special_defence": 60,
+    "speed": 40
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 100,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 70,
+  "experienceGroup": "slow",
+  "eggCycles": 30,
+  "eggGroups": [
+    "dragon",
+    "mineral"
+  ],
+  "moves": [
+    "1:metalclaw",
+    "1:twister",
+    "8:irondefense",
+    "16:dragonrage"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.richling.desc"
+  ],
+  "evolutions": [
+    {
+      "id": "richling_elrichmc",
+      "variant": "level_up",
+      "result": "elrichmc",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 40
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.6,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.0,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "defence": 1
+  }
+}

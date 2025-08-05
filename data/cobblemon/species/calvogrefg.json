@@ -1,0 +1,73 @@
+{
+  "implemented": true,
+  "name": "CalvoGrefg",
+  "nationalPokedexNumber": 10112,
+  "primaryType": "electric",
+  "secondaryType": "fighting",
+  "abilities": [
+    "speedboost",
+    "h:moxie"
+  ],
+  "baseStats": {
+    "hp": 70,
+    "attack": 120,
+    "defence": 60,
+    "special_attack": 80,
+    "special_defence": 60,
+    "speed": 140
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 265,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 15,
+  "eggGroups": [
+    "human_like"
+  ],
+  "moves": [
+    "1:machpunch",
+    "1:thundershock",
+    "1:taunt",
+    "22:highjumpkick",
+    "28:crosschop",
+    "34:teeterdance",
+    "40:closecombat",
+    "42:boomburst",
+    "50:thunder",
+    "58:voltswitch"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.calvogrefg.desc"
+  ],
+  "preEvolution": "thegrefg",
+  "evolutions": [],
+  "baseScale": 0.7,
+  "hitbox": {
+    "width": 0.7,
+    "height": 1.7,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "speed": 3
+  }
+}

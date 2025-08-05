@@ -1,0 +1,80 @@
+{
+  "implemented": true,
+  "name": "Illin",
+  "nationalPokedexNumber": 10120,
+  "primaryType": "ground",
+  "secondaryType": "fairy",
+  "abilities": [
+    "sandveil"
+  ],
+  "baseStats": {
+    "hp": 60,
+    "attack": 40,
+    "defence": 55,
+    "special_attack": 40,
+    "special_defence": 55,
+    "speed": 30
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 190,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 58,
+  "experienceGroup": "medium_slow",
+  "eggCycles": 20,
+  "eggGroups": [
+    "fairy",
+    "field"
+  ],
+  "moves": [
+    "1:sandattack",
+    "1:charm",
+    "6:mudslap",
+    "12:playnice"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.illin.desc"
+  ],
+  "evolutions": [
+    {
+      "id": "illin_illojuan",
+      "variant": "level_up",
+      "result": "illojuan",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 28
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.4,
+  "hitbox": {
+    "width": 0.5,
+    "height": 0.8,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "hp": 1
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "implemented": true,
+  "name": "Ibito",
+  "nationalPokedexNumber": 10116,
+  "primaryType": "water",
+  "secondaryType": "steel",
+  "abilities": [
+    "thickfat"
+  ],
+  "baseStats": {
+    "hp": 90,
+    "attack": 40,
+    "defence": 50,
+    "special_attack": 50,
+    "special_defence": 40,
+    "speed": 20
+  },
+  "behaviour": {
+    "resting": {
+      "canSleep": true,
+      "willSleepOnBed": false,
+      "depth": "normal",
+      "light": "any"
+    },
+    "moving": {
+      "canLook": true,
+      "walk": {
+        "canWalk": true,
+        "avoidsLand": false
+      }
+    }
+  },
+  "catchRate": 190,
+  "maleRatio": 0.5,
+  "shoulderMountable": false,
+  "baseExperienceYield": 60,
+  "experienceGroup": "slow",
+  "eggCycles": 25,
+  "eggGroups": [
+    "water_1",
+    "field"
+  ],
+  "moves": [
+    "1:watergun",
+    "1:tackle",
+    "5:defensecurl",
+    "10:rollout"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.ibito.desc"
+  ],
+  "evolutions": [
+    {
+      "id": "ibito_ibai",
+      "variant": "level_up",
+      "result": "ibai",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 30
+        }
+      ]
+    }
+  ],
+  "baseScale": 0.6,
+  "hitbox": {
+    "width": 0.9,
+    "height": 1.2,
+    "fixed": false
+  },
+  "baseFriendship": 70,
+  "evYield": {
+    "hp": 1
+  }
+}

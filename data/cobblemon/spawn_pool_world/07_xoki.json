@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "xoki-1",
+      "pokemon": "xoki",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "context": "grounded",
+      "bucket": "uncommon",
+      "level": "15-30",
+      "weight": 7.0,
+      "condition": {
+        "canSeeSky": true,
+        "timeRange": "night",
+        "biomes": [
+          "#minecraft:is_savanna",
+          "minecraft:plains"
+        ]
+      }
+    }
+  ]
+}

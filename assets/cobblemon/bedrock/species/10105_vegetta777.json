@@ -1,0 +1,13 @@
+{
+  "species": "vegetta777",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:vegetta777",
+      "model": "cobblemon:vegetta777.geo",
+      "texture": "cobblemon:vegetta777",
+      "layers": []
+    }
+  ]
+}
